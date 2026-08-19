@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+    color: rgb(192, 50, 50);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 50px;
+    font-style: italic;}
+    th{
+        color: rgb(53, 53, 151);
+        text-align: center;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 30px;
+        font-style: bold;}
+        .l{color: red;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 20px;
+            font-style: bold;
+            background-color: blanchedalmond;
+        }
+        p{
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 30px;
+        }
+        li{
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 30px;
+        }
+        a{
+                        font-family: 'Times New Roman', Times, serif;
+            font-size: 25px;
+        }
+        td{font-family: 'Times New Roman', Times, serif;
+            font-size: 30px;}
+        .logo{
+            width: 100%;
+            margin: auto;
+            align-items: center;
+        }
+        .logo h1{
+            width: 50%;
+            margin: auto;
+            text-align: center;
+            box-shadow: 3px 3px 3px 3px grey;
+            font-size: 40px;
+            color: rgb(40, 40, 170);
+        }
+        .nav li{
+            display: inline-flex;
+            margin: 7px;
+            padding: 10px;
+        }
+        .nav a{
+            text-decoration: none;
+            list-style: none;
+            font-size: 30px;
+            color: black;
+            font-style: italic;
+        }
+        .nav a:hover{
+            color: brown;
+            transition: 2s;
+            cursor: pointer;
+            padding: 5px;
+            box-shadow: 3px 3px 3px 3px grey;
+        }
+        .xxx{
+            width: 100%;
+            height: 100vh;
+        }
+        .xxx #xxx{
+            width: 85%;
+            height: 100vh;
+        }
+
